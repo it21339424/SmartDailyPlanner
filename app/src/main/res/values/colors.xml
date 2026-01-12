@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <!-- App Theme Colors -->
+    <color name="primary">#FF2196F3</color>
+    <color name="primary_dark">#FF1976D2</color>
+    <color name="accent">#FFFF9800</color>
+
+    <!-- Background Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background_light">#FFF5F5F5</color>
+    <color name="card_background">#FFFFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#DE000000</color>
+    <color name="text_secondary">#99000000</color>
+    <color name="text_hint">#61000000</color>
+
+    <!-- Status Colors -->
+    <color name="success">#FF4CAF50</color>
+    <color name="error">#FFF44336</color>
+    <color name="warning">#FFFFC107</color>
+
+    <!-- Task States -->
+    <color name="task_completed">#FFE0E0E0</color>
+    <color name="task_pending">#FFFFFFFF</color>
+    <color name="task_overdue">#FFFFEBEE</color>
+
+    <!-- Timer Colors -->
+    <color name="timer_active">#FF4CAF50</color>
+    <color name="timer_paused">#FFFFC107</color>
+    <color name="timer_inactive">#FF9E9E9E</color>
+
+    <!-- Category Colors -->
+    <color name="category_work">#FF2196F3</color>
+    <color name="category_study">#FF4CAF50</color>
+
+    <!-- Theme Background Options -->
+    <color name="theme_default">#FFF5F5F5</color>
+    <color name="theme_blue">#FFE3F2FD</color>
+    <color name="theme_green">#FFE8F5E9</color>
+    <color name="theme_purple">#FFF3E5F5</color>
+    <color name="theme_orange">#FFFFF3E0</color>
+    <color name="theme_pink">#FFFCE4EC</color>
+    <color name="theme_teal">#FFE0F2F1</color>
+    <color name="theme_dark">#FF424242</color>
+</resources>
