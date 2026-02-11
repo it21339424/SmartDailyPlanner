@@ -1,7 +1,7 @@
-## Smart Daily Planner
+# Smart Daily Planner
 Smart Daily Planner is an Android productivity application designed to help users manage tasks, improve focus, and track daily progress efficiently.
 
-## Features
+# Features
 - Task creation, update, and deletion
 - Focus Timer (Pomodoro-style)
 - Task reminders
@@ -10,7 +10,7 @@ Smart Daily Planner is an Android productivity application designed to help user
 - Local data storage using SharedPreferences
 - Clean MVVM-style architecture
 
-## Tech Stack
+# Tech Stack
 - Kotlin
 - Android Studio
 - Android SDK
@@ -18,7 +18,7 @@ Smart Daily Planner is an Android productivity application designed to help user
 - Gson
 - Material Design
 
-## Screenshots
+# Screenshots
 ![timer](https://github.com/user-attachments/assets/e5a675f8-ad0e-46b1-a8d6-f21cafcd6de2)
 ![task](https://github.com/user-attachments/assets/a9696bbb-0c76-483f-9340-0be3aca39b27)
 ![Theme](https://github.com/user-attachments/assets/baee5c05-348a-4189-bf6f-fac51796a472)
@@ -28,7 +28,7 @@ Smart Daily Planner is an Android productivity application designed to help user
 ![home](https://github.com/user-attachments/assets/8ca97983-15f1-4bcf-87a6-d3419d58c32b)
 
 
-## Project Structure
+# Project Structure
 app/
 ├── activities/
 ├── adapters/
@@ -37,6 +37,6 @@ app/
 └── widgets/
 
 
-## Academic Context
+# Academic Context
 This project was developed as a practical Android application for learning and academic purposes.
 
